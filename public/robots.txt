@@ -1,3 +1,5 @@
+
+Sitemap: https://77drive.netlify.app/sitemap.xml
 User-agent: Googlebot
 Allow: /
 
